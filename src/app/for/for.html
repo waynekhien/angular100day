@@ -1,0 +1,33 @@
+<h1>Khien</h1>
+
+<ul>
+  @if (user.length > 0) {
+    @for (item of user; track item.id; let count = $count; let isEven = $even; let isFirst = $first; let isLast = $last; let index = $index) {
+      
+      <li>{{ item.name }} - {{ item.id }} - {{ item.phone }}</li>
+
+      <span>at index {{ index }} out of {{ count }}</span>
+      <br />
+
+      @if (isEven) {
+        <span>I am even number</span>
+      } @else {
+        <span>I am odd number</span>
+      }
+
+      <br />
+
+      @if (isFirst) {
+        <span>I am first</span>
+      }
+
+      @if (isLast) {
+        <span>I am last</span>
+      }
+
+      <br /><br />
+    }
+  } @else {
+    <span>no user</span>
+  }
+</ul>

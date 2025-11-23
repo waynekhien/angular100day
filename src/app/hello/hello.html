@@ -1,0 +1,25 @@
+{{name}}
+
+<p>Hello</p>
+
+
+
+
+
+<input type="text" [value]="user.name">
+
+<button type="button" (click) = "handler()">Click me</button>
+<input type="text" [(ngModel)]="name">
+<br><br>
+
+<div>
+  @if (user.age >= 18) {
+    <p>Over</p>
+  } @else {
+    <p>Under</p>
+  }
+</div>
+<button type="button" (click)="user.age = user.age - 1">-</button>
+{{ user.name }}
+{{ user.age }}
+<button type="button" (click)="user.age = user.age + 1">+</button>

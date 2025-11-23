@@ -1,0 +1,9 @@
+<h1>Khien</h1>
+
+
+<button (click)="isDanger = !isDanger">Toggle Danger</button>
+<br>
+<button (click)="isWarning = !isWarning">Toggle Warning</button>
+<div [class]="classes"></div>
+
+<p [style.--text-color]="isDanger ? 'red' : 'blue'" [style]="{color: 'var(--text-color)', backgroundColor: 'yellow', fontSize: '2rem'}">Style Binding</p>
